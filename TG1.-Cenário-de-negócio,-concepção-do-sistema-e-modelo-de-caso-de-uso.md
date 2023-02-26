@@ -18,3 +18,45 @@ Impactados: Prefeituras, cidadãos, donos de estabelecimentos e pessoas que resi
 
 # 5. Identifique os principais critérios de qualidade para o produto
 Os critérios de qualidade são definidos pelo quão bem o sistema conseguirá transmitir informações sobre a localização e estado do local que precisa de mudanças para acessibilidade. Além disso, a interface prática e intuitiva também é um fator necessário para os usuários reportarem o mais rápido sem dificuldades.
+
+
+***
+
+# 1. Identificar casos de uso de negócio por ator(cumprir metas do usuário);
+![image (1)](https://user-images.githubusercontent.com/99259811/221441703-b5d3a674-b71c-48aa-b56d-e70a631f7e69.png)
+![image](https://user-images.githubusercontent.com/99259811/221441708-e942fe63-4450-4047-96fa-0dd322c6e2f3.png)
+
+# 2. Descrever os casos de uso de forma resumida;
+Realizar denuncia:
+O usuário realiza uma denuncia utilizando o aplicativo para mandar uma foto da ocorrência em particular junto de sua geolocalização, podendo também mandar uma descrição escrita.
+
+Punir usuário: Este caso de uso permite que o analista das denúncias puna o usuário enviando avisos pelos seus erros e até proibir seu uso, dado a situação.
+
+Analisa denúncia:
+Um analista, através da lista de denúncias em um banco de dados, julga seguir em frente com uma denúncia ou recusá-la.
+
+Gerenciar categorias: Categorizar o tipo de problema denunciado pelo usuário, por exemplo: ao receber uma calçada mal feita categorizar como problema de mobilidade para cadeirantes.
+
+Logar no sistema:
+O usuário abre o aplicativo e deve logar em sua conta .gov para que possa utilizar o sistema
+# 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
+1. Usuário identifica um problema que dificulta a vivência de pessoas com algum tipo de deficiência e tira uma foto do mesmo. 
+
+2. Usuário entra com texto detalhando o problema. (Opcional) 
+
+3. Usuário finaliza e envia a denúncia. 
+
+4. Sistema localiza o usuário através dos serviços de localização do aparelho. 
+
+5. Sistema envia a denúncia para o banco de dados da prefeitura do local designado. 
+
+6. Órgão governamental analisa a denúncia e age de acordo com o problema. 
+Neste passo o órgão deverá negociar com estabelecimentos denunciados, ou arcar com os custos caso o local seja público. 
+
+7. Problema é resolvido e vivência da PcD volta à normalidade.
+# 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
+
+Diagrama de Caso de Uso:
+![Safeciente](https://user-images.githubusercontent.com/99259811/221441651-8d653406-a603-4652-aa39-417bd7eed053.jpg)
+
+
