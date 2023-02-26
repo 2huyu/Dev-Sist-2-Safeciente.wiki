@@ -1,4 +1,4 @@
-#Cenário de negócio / Concepção:
+# Cenário de negócio / Concepção:
 ## 1. O problema ou oportunidade percebida
 Ambientes urbanos no escopo geral são mal planejados, isso gera diversos tipos de problemas de mobilidade, porém os mais afetados são pessoas com deficiência, devido a falta de consideração, na maioria das vezes, no planejamento urbano. Entretanto, nosso sistema entra de forma a tentar auxiliar as pessoas com deficiência física.
 
