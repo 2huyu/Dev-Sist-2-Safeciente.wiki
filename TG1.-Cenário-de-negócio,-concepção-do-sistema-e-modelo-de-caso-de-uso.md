@@ -25,7 +25,7 @@ Os critérios de qualidade são definidos pelo quão bem o sistema conseguirá t
 # Modelo de caso de uso:
 ## 1. Identificar casos de uso de negócio por ator(cumprir metas do usuário);
 ![image (3)](https://user-images.githubusercontent.com/99259811/221727000-201b8045-ca7b-41ce-91c0-f7b918dc4fb3.png)
-![image](https://user-images.githubusercontent.com/99259811/221441708-e942fe63-4450-4047-96fa-0dd322c6e2f3.png)
+![Sem título](https://user-images.githubusercontent.com/99259811/224696112-a28b614e-8d31-41f7-a283-929cb92b0c21.png)
 
 ## 2. Descrever os casos de uso de forma resumida;
 Realizar denuncia:
