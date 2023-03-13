@@ -44,7 +44,7 @@ Logar no sistema:
 > O usuário entra com seus dados de sua conta do governo brasileiro (.gov) na tela inicial do aplicativo para conseguir acesso ao sistema. Ele pode escolher a opção de recuperar senha.
 
 Enviar foto:
-> Durante a tela de denúncia, o usuário tira uma foto ao apertar no botão. Após isso, ele pode selecionar entre tirar outra foto ou aceitar a atual e escrever uma descrição para essa foto.
+> Durante a tela de denúncia, o usuário tira uma foto ao apertar no botão. Após isso, ele pode selecionar entre tirar outra foto ou escrever uma descrição para essa foto e aceitar o envio.
 
 Ativar geolocalização:
 > Ao clicar em realizar denúncia, uma janela pedindo ao usuário ativar a geolocalização aparece e encaminha o dispositivo para suas configurações para ativar esse sistema.
