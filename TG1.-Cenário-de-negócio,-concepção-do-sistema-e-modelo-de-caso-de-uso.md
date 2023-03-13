@@ -3,10 +3,10 @@
 Ambientes urbanos no escopo geral são mal planejados, isso gera diversos tipos de problemas de mobilidade, porém os mais afetados são pessoas com deficiência, devido a falta de consideração, na maioria das vezes, no planejamento urbano. Entretanto, nosso sistema entra de forma a tentar auxiliar as pessoas com deficiência física.
 
 ## 2. A razão ou justificativa para esta demanda;
-Existem poucos sistemas que agem nessa problemática de democratização da mobilidade em centros urbanos, dessa forma PCDs enfrentam desafios para se locomoverem em diversos locais das cidades. Dessa forma nosso sistema aparece de forma que seja possível reportar de forma eficiente locais com pouca acessibilidade, para que assim o governo seja avisado e tome providências
+Existem poucos sistemas que agem nessa problemática de democratização da mobilidade em centros urbanos, dessa forma pessoas com deficiência (PcDs) enfrentam desafios para se locomoverem em diversos locais das cidades. Dessa forma nosso sistema aparece de forma que seja possível reportar de forma eficiente locais com pouca acessibilidade, para que assim o governo seja avisado e tome providências
 
 ## 3. A descrição sucinta do produto de software que será produzido
-O software será um aplicativo para aparelhos móveis, na qual o usuário deve se conectar com sua conta GOV e ligar sua geolocalização (GPS) para ter acesso as funções do aplicativo. Após se conectar, o usuário é mandado a tela principal, onde é mostrado o nome associado a conta conectada, um botão para sair de sua conta e o botão principal para acessar o menu de denúncia.
+O software será um aplicativo para aparelhos móveis, na qual o usuário deve se conectar com sua conta GOV e ligar sua geolocalização, por meio do Global Positioning System (GPS) do dispositivo móvel, para ter acesso as funções do aplicativo. Após se conectar, o usuário é mandado a tela principal, onde é mostrado o nome associado a conta conectada, um botão para sair de sua conta e o botão principal para acessar o menu de denúncia.
 
 Tendo escolhido realizar a denúncia, o aplicativo pedirá ao usuário que tire uma foto da área prejudicada em questão, pedindo também uma breve descrição daquilo que esta fotografando e onde este se encontra, tendo completado as duas etapas anteriores o aplicativo irá enviar estes dados assim como a geolocalização atual do usuário a um banco de dados da prefeitura específica de onde o usuário enviou tal denúncia. Os tipos de problemas podem ser dividos e classificados em diferentes tópicos, dado a necessidade.
 
@@ -58,6 +58,6 @@ Neste passo o órgão deverá negociar com estabelecimentos denunciados, ou arca
 ## 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 
 Diagrama de Caso de Uso:
-![Safeciente](https://user-images.githubusercontent.com/99259811/221441651-8d653406-a603-4652-aa39-417bd7eed053.jpg)
+![Safeciente](https://user-images.githubusercontent.com/99259811/224692983-68a06aca-100d-4188-81f3-0e5966716c3b.jpg)
 
 
