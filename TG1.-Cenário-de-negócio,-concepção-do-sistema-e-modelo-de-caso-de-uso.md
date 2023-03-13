@@ -28,23 +28,23 @@ Os critérios de qualidade são definidos pelo quão bem o sistema conseguirá t
 ![Sem título](https://user-images.githubusercontent.com/99259811/224696112-a28b614e-8d31-41f7-a283-929cb92b0c21.png)
 
 ## 2. Descrever os casos de uso de forma resumida;
-### Realizar denuncia:
-O usuário realiza uma denuncia como sua opção principal no aplicativo, incluindo enviar uma foto da ocorrência, ativar o sistema geolocalização e podendo enviar uma descrição escrita após tirar a foto.
+Realizar denuncia:
+> O usuário realiza uma denuncia como sua opção principal no aplicativo, incluindo enviar uma foto da ocorrência, ativar o sistema geolocalização e podendo enviar uma descrição escrita após tirar a foto.
 
-### Punir usuário:
-Após encontrar uma denúncia que viola os termos de responsabilidade do usuário, o analista pune o usuário. O analista pode escolher entre enviar avisos e adicionar pontos de má reputação do usuário ou invalidar sua conta para o uso do sistema. Se invalidar a conta do sistema, pode escolher se o tempo de banimento terá vencimento ou se será indeterminado.
+Punir usuário:
+> Após encontrar uma denúncia que viola os termos de responsabilidade do usuário, o analista pune o usuário. O analista pode escolher entre enviar avisos e adicionar pontos de má reputação do usuário ou invalidar sua conta para o uso do sistema. Se invalidar a conta do sistema, pode escolher se o tempo de banimento terá vencimento ou se será indeterminado.
 
-### Analisa denúncia:
-Um analista, através da lista de denúncias em um banco de dados, julga os dados recebidos e decide enviar para uma lista específica entre as categoria. Se decidir recusar a denúncia, envia para uma categoria de denúncias inválidas para usar como prova de punição, caso necessário.
+ Analisa denúncia:
+> Um analista, através da lista de denúncias em um banco de dados, julga os dados recebidos e decide enviar para uma lista específica entre as categoria. Se decidir recusar a denúncia, envia para uma categoria de denúncias inválidas para usar como prova de punição, caso necessário.
 
-### Gerenciar categorias: 
-O analista categoriza uma denúncia recebida de acordo com o tipo de problema. Ele pode criar e excluir categorias e pode adicionar e mover denúncias em cada uma delas.
+ Gerenciar categorias: 
+> O analista categoriza uma denúncia recebida de acordo com o tipo de problema. Ele pode criar e excluir categorias e pode adicionar e mover denúncias em cada uma delas.
 
-### Logar no sistema:
-O usuário entra com seus dados de sua conta do governo brasileiro (.gov) na tela inicial do aplicativo para conseguir acesso ao sistema. Ele pode escolher a opção de recuperar senha.
+Logar no sistema:
+> O usuário entra com seus dados de sua conta do governo brasileiro (.gov) na tela inicial do aplicativo para conseguir acesso ao sistema. Ele pode escolher a opção de recuperar senha.
 
 Enviar foto:
-Durante a tela de denúncia, o usuário tira uma foto ao apertar no botão. Após isso, ele pode selecionar entre tirar outra foto ou aceitar a atual e escrever uma descrição para essa foto.
+> Durante a tela de denúncia, o usuário tira uma foto ao apertar no botão. Após isso, ele pode selecionar entre tirar outra foto ou aceitar a atual e escrever uma descrição para essa foto.
 
 Ativar geolocalização:
 > Ao clicar em realizar denúncia, uma janela pedindo ao usuário ativar a geolocalização aparece e encaminha o dispositivo para suas configurações para ativar esse sistema.
