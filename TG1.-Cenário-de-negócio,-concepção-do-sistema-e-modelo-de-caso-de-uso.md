@@ -53,20 +53,7 @@ Escrever descrição:
 > O usuário opcionalmente descreve a situação do lugar, sua localização, especificação do problema, entre outras características.
 
 ## 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
-1. Usuário identifica um problema que dificulta a vivência de pessoas com algum tipo de deficiência e tira uma foto do mesmo. 
-
-2. Usuário entra com texto detalhando o problema. (Opcional) 
-
-3. Usuário finaliza e envia a denúncia. 
-
-4. Sistema localiza o usuário através dos serviços de localização do aparelho. 
-
-5. Sistema envia a denúncia para o banco de dados da prefeitura do local designado. 
-
-6. Órgão governamental analisa a denúncia e age de acordo com o problema. 
-Neste passo o órgão deverá negociar com estabelecimentos denunciados, ou arcar com os custos caso o local seja público. 
-
-7. Problema é resolvido e vivência da pessoa com deficiência volta à normalidade.
+![casocrit](https://user-images.githubusercontent.com/99259811/224767771-1dc29b09-2b2e-4167-8b81-3cccad819222.png)
 
 ## 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 
