@@ -708,7 +708,6 @@ div.WordSection1
 -->
 </style>
 <!--[if gte mso 10]>
-<style>
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Tabela normal";
@@ -755,7 +754,6 @@ table.MsoTableGrid
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:minor-bidi;
 	mso-fareast-language:EN-US;}
-</style>
 <![endif]-->
 </head>
 
