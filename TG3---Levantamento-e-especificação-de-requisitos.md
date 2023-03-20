@@ -800,6 +800,24 @@ Conforme mencionado em fatores humanos, os compradores querem completar o proces
 
 
 ## Requisitos Funcionais
+**Prioridade**
+* o usuário poderá acessar o aplicativo com sua conta GOV.br 
+* para o login, haverá um campo solicitando o CPF e, por conseguinte a senha do usuário.
+* haverá uma opção para informar o usuário sobre como funciona conta gov.br ou login único, caso não tenha conta.
+* o usuário poderá denunciar lugares como terreno de difícil locomoção, sem comunicação em braile, sem elevador ou rampa.
+* o usuário poderá apertar em realizar a denúncia
+* o usuário poderá tirar foto com a câmera do celular tanto posterior quanto frontal
+* o usuário poderá escrever descrições ou enviar sem descrição.
+* o usuário poderá tirar mais fotos para detalhar diferentes ângulos, na mesma denúncia.
+* o usuário poderá receber punições por descumprimento dos termos de responsabilidade.
+* o aplicativo oferece agradecimentos ao usuário e direciona-o de volta à página inicial.
+* o usuário poderá ver suas punições em seu perfil.
+* o analista poderá checar as denúncias através do sistema de gerenciamento do banco de dados do governo
+* o analista poderá ver a localização da denúncia do usuário.
+* o analista poderá contatar a prefeitura responsável pela administração urbana do local de origem da denúncia.
+* o sistema deverá disponibilizar o termo de uso, política de privacidade e nota informativa
+* o sistema poderá informar e ensinar quais os tipos de deficiência existentes e o que se encaixa como um “local sem acessibilidade”
+
 
 ## Requisitos Não Funcionais
 
