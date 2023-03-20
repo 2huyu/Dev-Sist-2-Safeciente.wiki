@@ -818,7 +818,21 @@ Conforme mencionado em fatores humanos, os compradores querem completar o proces
 * o sistema deverá disponibilizar o termo de uso, política de privacidade e nota informativa
 * o sistema poderá informar e ensinar quais os tipos de deficiência existentes e o que se encaixa como um “local sem acessibilidade”
 
-
 ## Requisitos Não Funcionais
+* a opção de informar como funciona a conta gov.br direciona o usuário para uma página do aplicativo do gov.br 
+* o sistema deve se conectar com o sistema de gerenciamento de banco de dados do governo federal.
+* o aplicativo pede permissão para tirar fotos e gravar vídeos no aparelho do usuário 
+* o sistema localizará a origem da foto do usuário através dos metadados gerados pela geolocalização, quanto da denúncia enviada
+* o sistema precisará de conexão via dados móveis ou wifi do usuário para se conectar na conta.
+* o limite de fotos adicionais no envio da denúncia será de 3.
+* o limite de caracteres na descrição da denúncia será de 500.
+* haverá um termo de responsabilidade para que o usuário não utilize o aplicativo para intenções indevidas
+* o aplicativo poderá ser acessado através do aplicativo pai gov.br
+* o analista poderá escolher enviar um aviso ao usuário
+* o sistema deverá disponibilizar para o usuário a gerência de seu consentimento aos dados pessoais
+* o sistema deverá ter respostas e requisições rápidas, de até 2 segundos.
+* o sistema deverá solicitar login novamente do usuário após 1 minuto de inatividade
+* o sistema recomeçará o processo de denúncia se o usuário permanecer 30 segundos de inatividade ou passar 2 minutos sem enviar.
+* deverá ser possível o sistema suportar uma grande quantidade de usuários simultaneamente
 
 ## Regras de Negócio
