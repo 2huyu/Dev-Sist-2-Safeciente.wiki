@@ -836,3 +836,4 @@ Conforme mencionado em fatores humanos, os compradores querem completar o proces
 * deverá ser possível o sistema suportar uma grande quantidade de usuários simultaneamente
 
 ## Regras de Negócio
+![regrasdenegocio](https://user-images.githubusercontent.com/99259811/226360213-0d10a17f-a676-4b31-bdcf-6bfb5edf517c.png)
