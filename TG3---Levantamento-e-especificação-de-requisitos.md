@@ -1,5 +1,5 @@
 # Especificação de requisitos:
-[Safeciente_especificacao_complementar.pdf](https://github.com/2huyu/Dev-Sist-2-Safeciente/files/11023986/Safeciente_especificacao_complementar.pdf)
+
 
 ## Requisitos Funcionais
 **Prioridade**
@@ -39,5 +39,5 @@
 * (ALTA) O sistema deverá conseguir processar grandes quantidades de requisições enviadas em curto espaço de tempo
 
 ## Regras de Negócio
-![Captura de tela 2023-03-20 212133](https://user-images.githubusercontent.com/99259811/226492811-6b2a89dc-b8e4-418a-954e-eff07430cbba.png)
+![Captura de tela 2023-03-20 213314](https://user-images.githubusercontent.com/99259811/226493934-05775e85-21ab-465e-b59b-d0cfa35cd718.png)
 
