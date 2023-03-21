@@ -39,5 +39,5 @@
 * (ALTA) O sistema deverá conseguir processar grandes quantidades de requisições enviadas em curto espaço de tempo
 
 ## Regras de Negócio
-![Captura de tela 2023-03-20 211916](https://user-images.githubusercontent.com/99259811/226492726-26e99d0d-642d-401d-b05c-20ec1ea55d7d.png)
+![Captura de tela 2023-03-20 212133](https://user-images.githubusercontent.com/99259811/226492811-6b2a89dc-b8e4-418a-954e-eff07430cbba.png)
 
