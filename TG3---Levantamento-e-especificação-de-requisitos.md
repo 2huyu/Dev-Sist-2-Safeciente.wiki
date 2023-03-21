@@ -1,5 +1,5 @@
 # Especificação de requisitos:
-
+[Safeciente_especificacao_complementar.pdf](https://github.com/2huyu/Dev-Sist-2-Safeciente/files/11024038/Safeciente_especificacao_complementar.pdf)
 
 ## Requisitos Funcionais
 **Prioridade**
