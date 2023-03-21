@@ -1,4 +1,4 @@
-bEM Vindo ao nosso aplicativo Safeciente!
+bEM Vindo ao aplicativo SAFECIENTE!
 
 
 
