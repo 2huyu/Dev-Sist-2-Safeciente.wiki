@@ -19,18 +19,20 @@
 * (ALTA) O analista poderá contatar a prefeitura responsável pela administração urbana do local de origem da denúncia.
 * (ALTA) O sistema deverá disponibilizar o termo de uso, política de privacidade e nota informativa
 * (MÉDIA) O sistema poderá informar e ensinar quais os tipos de deficiência existentes e o que se encaixa como um “local sem acessibilidade”
+* (MÉDIA) A opção de informar como funciona a conta gov.br direciona o usuário para uma página do aplicativo do gov.br 
+* (ALTA) O aplicativo pede permissão para tirar fotos e gravar vídeos no aparelho do usuário 
+* (ALTA) O sistema precisará de conexão via dados móveis ou wifi do usuário para se conectar na conta.
+* (MÉDIA) O analista poderá escolher enviar um aviso ao usuário
+
 
 ## Requisitos Não Funcionais
-* (MÉDIA) A opção de informar como funciona a conta gov.br direciona o usuário para uma página do aplicativo do gov.br 
+
 * (ALTA) O sistema deve se conectar com o sistema de gerenciamento de banco de dados do governo federal.
-* (ALTA) O aplicativo pede permissão para tirar fotos e gravar vídeos no aparelho do usuário 
 * (ALTA) O sistema localizará a origem da foto do usuário através dos metadados gerados pela geolocalização, quanto da denúncia enviada
-* (ALTA) O sistema precisará de conexão via dados móveis ou wifi do usuário para se conectar na conta.
 * (MÉDIA) O limite de fotos adicionais no envio da denúncia será de 3.
 * (MÉDIA) O limite de caracteres na descrição da denúncia será de 500.
 * (ALTA) Haverá um termo de responsabilidade para que o usuário não utilize o aplicativo para intenções indevidas
 * (BAIXA) O aplicativo poderá ser acessado através do aplicativo pai "gov.br"
-* (MÉDIA) O analista poderá escolher enviar um aviso ao usuário
 * (ALTA) O sistema deverá disponibilizar para o usuário a gerência de seu consentimento aos dados pessoais
 * (ALTA) O sistema deverá ter respostas e requisições rápidas, de até 2 segundos.
 * (MÉDIA) O sistema deverá solicitar login novamente do usuário após 3 minuto de inatividade
