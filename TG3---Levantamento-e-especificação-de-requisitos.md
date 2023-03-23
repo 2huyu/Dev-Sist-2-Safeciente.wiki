@@ -2,7 +2,7 @@
 [Safeciente_especificacao_complementar.pdf](https://github.com/2huyu/Dev-Sist-2-Safeciente/files/11024038/Safeciente_especificacao_complementar.pdf)
 
 ## Requisitos Funcionais
-**Prioridade**
+**(Prioridade)**
 * (ALTA) O usuário poderá acessar o aplicativo com sua conta GOV.br 
 * (ALTA) Para o login, haverá um campo solicitando o CPF e, por conseguinte a senha do usuário.
 * (BAIXA) Haverá uma opção para informar o usuário sobre como funciona conta gov.br ou login único, caso não tenha conta.
