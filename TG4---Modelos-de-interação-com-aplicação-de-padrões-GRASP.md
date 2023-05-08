@@ -22,10 +22,10 @@
 
 **Indireção**: A classe ArmazenamentoPersistente serve como mediador do acesso ao banco de dados, desacoplando esse conjunto de responsabilidades da classe DenunciaController e os atribuindo a uma classe especializada.
 
-**Polimorfismo**: Não foi encontrada necessidade de utilização de herança, composição ou de adaptadores no sistema, pois não foi identificado muitas variabilidades de tipos. Pensamos em criar a classe de usuário, mas o usuário seria uma classe acessada no banco de dados do governo. E ele apenas se conectaria ao sistema através do LoginController
-
 **Fabricação**: Inventamos uma classe chamada ArmazenamentoPersistente para simplificar e separar das outras classes a responsabilidade do acesso ao banco de dados, assim como as operações envolvidas com ele.
 
 **Variações Protegidas:** O uso do padrão de encapsulamento dos atributos, de interfaces para o usuário, já são modos de proteção dos elementos para que classes diferentes não interfiram na execução e atributo de outras.
 
 **Especialista na Informação:** As classes responsáveis por conhecer as informações das instâncias de outros objetos são as controladoras, armazenando dados gerados de usuário, das denúncias e controlando eventos como apresentar visões ao usuário e trocar informações com a database externa do governo.
+
+Não foi encontrada necessidade de utilização de herança, composição ou de adaptadores no sistema, pois não foi identificado muitas variabilidades de tipos. Pensamos em criar a classe de usuário, mas o usuário seria uma classe acessada no banco de dados do governo. E ele apenas se conectaria ao sistema através do LoginController
