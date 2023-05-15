@@ -1,6 +1,5 @@
 # • Elabore uma visão de alto nível do sistema do projeto, utilizando o diagrama de componentes.
-
-![Diagrama De Componente](https://github.com/2huyu/Dev-Sist-2-Safeciente/assets/99259811/0067b87d-6794-46c3-87fa-b10bc02e6cad)
+![Diagrama De Componente](https://github.com/2huyu/Dev-Sist-2-Safeciente/assets/99259811/3ec30013-a056-4308-a484-9a8f6ed48950)
 
 #  Descreva o motivo de um componente estar conectado a outro.
 
